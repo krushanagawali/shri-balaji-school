@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent-Teacher Association | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+   <script src="/components.js" defer></script>
+
+    
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/classes.jpg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Parent-Teacher Association</h1>
+            <p class="page-hero-subtitle">Fostering a transparent, collaborative partnership to guide the future of our scholars.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="notices.html">Notice Board</a></li>
+                <li><a href="calendar.html">Academic Calendar</a></li>
+                <li><a href="pta.html" class="active">PTA</a></li>
+                <li><a href="booklists.html">Booklists & Uniforms</a></li>
+                <li><a href="alumni.html">Alumni Network</a></li>
+            </ul>
+        </div>
+    </div>
+
+   <!-- =========================
+         PTA CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Collaborative Partnership</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">The Vital Role of the PTA</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    We firmly believe that an exceptional education is built on an active, transparent partnership between our educators and parents. The Parent-Teacher Association serves as the critical bridge connecting home life with academic excellence.
+                </p>
+            </div>
+
+            <!-- Main Editorial Split Narrative -->
+            <div class="about-split" style="align-items: center; margin-bottom: 60px;">
+                <div style="padding-right: 20px;">
+                    <span style="color: var(--color-maroon-accent); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 10px;">Unified Leadership</span>
+                    <h3 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-primary-dark); line-height: 1.2; margin-bottom: 20px;">Shaping the Future Together</h3>
+                    
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px;">
+                        The PTA executive committee meets regularly with school management to discuss curriculum enhancements, student welfare programs, safety protocols, and co-curricular enrichment. 
+                    </p>
+                    
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 25px;">
+                        This direct parental representation ensures that every family's voice helps shape the ongoing evolution and administrative direction of our academy.
+                    </p>
+
+                    <!-- Meeting Schedule Highlight Box -->
+                    <div style="background: var(--color-gold-light); border-left: 4px solid var(--color-maroon-accent); padding: 20px 25px; border-radius: 6px; font-weight: 700; color: var(--color-primary-dark); box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <i class="fas fa-calendar-alt" style="color: var(--color-maroon-accent); margin-right: 10px;"></i> Next General PTA Meeting: <span style="color: var(--color-maroon-accent); font-family: var(--font-serif); font-size: 1.1rem; display: block; margin-top: 4px;">First Saturday of Every Month</span>
+                    </div>
+                </div>
+
+                <!-- Highlight Stat Box on the Right -->
+                <div style="background: var(--color-primary-dark); padding: 50px 40px; border-radius: 16px; color: var(--color-text-light); border-top: 4px solid var(--color-gold-accent); box-shadow: 0 20px 40px rgba(50,12,18,0.15);">
+                    <i class="fas fa-hands-helping" style="font-size: 3.5rem; color: var(--color-gold-accent); margin-bottom: 20px; display: block;"></i>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-gold-accent); margin-bottom: 15px;">A Shared Vision</h4>
+                    <p style="font-size: 1.05rem; color: rgba(255,255,255,0.85); line-height: 1.8; margin-bottom: 0;">
+                        When parents and teachers work hand in hand, student confidence triples, discipline strengthens, and academic milestones become inevitable.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The 4-Card PTA Core Objectives Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 50px;">
+                
+                <!-- Card 1 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-comments" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Transparent Communication</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Strengthening two-way feedback channels to ensure parents stay fully informed about their child's holistic progress.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-maroon-accent);"></div>
+                    <i class="fas fa-shield-alt" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-maroon-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Welfare & Safety Audits</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Actively monitoring student well-being and continuously auditing campus safety protocols alongside administration.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-theater-masks" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Festival & Event Support</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Providing vital logistical and cultural support during our Annual Bal Mahotsav and district sports tournaments.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-maroon-accent);"></div>
+                    <i class="fas fa-lightbulb" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-maroon-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Policy Feedback Loop</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Collaborating on co-curricular enhancements and infrastructure growth initiatives to elevate student life.</p>
+                </div>
+
+            </div>
+
+            <!-- PTA Footer Banner -->
+            <div style="background: var(--color-primary-dark); color: var(--color-text-light); padding: 35px 40px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-top: 4px solid var(--color-gold-accent); box-shadow: 0 15px 30px rgba(50,12,18,0.12);">
+                <div>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-gold-accent); margin-bottom: 6px;">Want to Join the Executive PTA Committee?</h4>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; margin: 0;">Reach out to our administrative office during your next visit to learn how you can contribute.</p>
+                </div>
+                <a href="/admissions/portal.html" class="btn-gold" style="background: var(--color-gold-accent); color: var(--color-primary-dark) !important; border-color: var(--color-gold-accent);">Get Involved</a>
+            </div>
+
+        </div>
+    </section>
+
+   <special-footer></special-footer>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Portal | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/components.js" defer></script>
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/school-building.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Application Portal</h1>
+            <p class="page-hero-subtitle">Begin your child's journey. Submit your digital inquiry below.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="process.html">Process</a></li>
+                <li><a href="eligibility.html">Eligibility</a></li>
+                <li><a href="fees.html">Fees & Scholarships</a></li>
+                <li><a href="tour.html">Campus Tour</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="portal.html" class="active">Apply Now</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =========================
+         PORTAL CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Gateway to Excellence 2026-2027</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Begin Your Child's Journey</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    Take the first step toward securing a world-class education for your child. Submit the preliminary details below, and our admissions counselors will guide you through the rest.
+                </p>
+            </div>
+
+            <!-- Two-Column Admissions Split Container -->
+            <div style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start;">
+                
+                <!-- Left Column: The Inquiry Form -->
+                <div style="background: var(--color-bg-card); padding: 50px 40px; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); border: 1px solid var(--color-border); border-top: 5px solid var(--color-gold-accent);">
+                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-primary-dark); margin-bottom: 25px;">Official Inquiry Form</h3>
+                    
+                    <form class="contact-form w-100" action="https://formspree.io/f/xbjnqwe" method="POST" style="width: 100%;">
+                        
+                        <div class="admission-form-group" style="margin-bottom: 20px;">
+                            <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Parent / Guardian Full Name</label>
+                            <input type="text" class="form-control" name="parent_name" placeholder="e.g. Ramesh Patil" required style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <div class="admission-form-group">
+                                <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Mobile Number</label>
+                                <input type="tel" class="form-control" name="phone_number" placeholder="+91 XXXXX XXXXX" required style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);">
+                            </div>
+                            <div class="admission-form-group">
+                                <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Email Address</label>
+                                <input type="email" class="form-control" name="email_address" placeholder="name@example.com" required style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);">
+                            </div>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <div class="admission-form-group">
+                                <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Child's Full Name</label>
+                                <input type="text" class="form-control" name="child_name" placeholder="e.g. Aarav Patil" required style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);">
+                            </div>
+                            <div class="admission-form-group">
+                                <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Grade Seeking</label>
+                                <select class="form-control" name="admission_grade" required style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);">
+                                    <option value="" disabled selected>Select Grade</option>
+                                    <option value="Playgroup/KG">Playgroup / KG</option>
+                                    <option value="Primary (1st-4th)">Lower Primary (Class 1-4)</option>
+                                    <option value="Upper Primary (5th-7th)">Upper Primary (Class 5-7)</option>
+                                    <option value="Secondary (8th-10th)">Secondary (Class 8-10)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="admission-form-group" style="margin-bottom: 25px;">
+                            <label style="display: block; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 8px; font-size: 0.9rem;">Message / Specific Queries (Optional)</label>
+                            <textarea class="form-control" name="message" rows="3" placeholder="Any specific questions regarding bus transport routes in Akola/Balapur, fee installments, or previous schooling..." style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-light);"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-gold w-100" style="padding: 16px; font-size: 1.05rem; box-shadow: 0 10px 25px rgba(212,163,89,0.3);">Submit Registration Inquiry &rarr;</button>
+
+                        <p style="font-size: 0.82rem; color: var(--color-text-muted); text-align: center; margin-top: 20px;">
+                            <i class="fas fa-shield-alt" style="color: var(--color-gold-accent); margin-right: 5px;"></i> Privacy Protected. Submitted details are processed with strict confidentiality by our admissions desk.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Right Column: What Happens Next & Contact -->
+                <div style="background: var(--color-primary-dark); color: var(--color-text-light); padding: 50px 40px; border-radius: 16px; border-top: 5px solid var(--color-maroon-accent); box-shadow: 0 20px 40px rgba(50,12,18,0.15); display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    
+                    <div>
+                        <span style="color: var(--color-gold-accent); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: 0.75rem; display: block; margin-bottom: 8px;">The Process</span>
+                        <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-gold-light); margin-bottom: 25px;">What Happens Next?</h3>
+                        
+                        <ul style="list-style: none; padding: 0; margin: 0 0 35px 0;">
+                            <li style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px;">
+                                <div style="width: 30px; height: 30px; background: var(--color-gold-accent); color: var(--color-primary-dark); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; margin-top: 2px;">1</div>
+                                <div>
+                                    <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px; color: #fff;">Application Review</strong>
+                                    <span style="color: rgba(255,255,255,0.75); font-size: 0.92rem; line-height: 1.6;">Our admissions desk will review your inquiry to check immediate seat availability for the requested grade.</span>
+                                </div>
+                            </li>
+                            <li style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px;">
+                                <div style="width: 30px; height: 30px; background: var(--color-gold-accent); color: var(--color-primary-dark); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; margin-top: 2px;">2</div>
+                                <div>
+                                    <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px; color: #fff;">Counselor Callback (Within 24 Hrs)</strong>
+                                    <span style="color: rgba(255,255,255,0.75); font-size: 0.92rem; line-height: 1.6;">A senior counselor will call you directly to answer your queries and schedule a physical campus tour.</span>
+                                </div>
+                            </li>
+                            <li style="display: flex; align-items: flex-start; gap: 15px;">
+                                <div style="width: 30px; height: 30px; background: var(--color-gold-accent); color: var(--color-primary-dark); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; margin-top: 2px;">3</div>
+                                <div>
+                                    <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px; color: #fff;">Campus Visit & Verification</strong>
+                                    <span style="color: rgba(255,255,255,0.75); font-size: 0.92rem; line-height: 1.6;">Bring your child to explore our smart classrooms, complete document verification, and finalize enrollment.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div style="border-top: 1px solid rgba(255,255,255,0.15); padding-top: 25px;">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-gold-accent); margin-bottom: 12px;">Need Immediate Assistance?</h4>
+                        <div style="font-size: 0.95rem; color: rgba(255,255,255,0.8); margin-bottom: 8px;">
+                            <i class="fas fa-phone-alt" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Direct Helpline: <strong style="color: #fff;">+91 9763757391</strong>
+                        </div>
+                        <div style="font-size: 0.95rem; color: rgba(255,255,255,0.8);">
+                            <i class="fas fa-envelope" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Admissions Email: <strong style="color: #fff;">info@shribalajieng.com</strong>
+                        </div>
+                    </div>
+                    
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   <special-footer></special-footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board & Circulars | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/classes.jpg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Notice Board</h1>
+            <p class="page-hero-subtitle">Official updates, administrative announcements, and essential circulars for parents and scholars.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="notices.html" class="active">Notice Board</a></li>
+                <li><a href="calendar.html">Academic Calendar</a></li>
+                <li><a href="pta.html">PTA</a></li>
+                <li><a href="booklists.html">Booklists & Uniforms</a></li>
+                <li><a href="alumni.html">Alumni Network</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =========================
+         NOTICE BOARD CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Live Updates & Bulletins</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Official Circulars & Notices</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    Stay fully informed with real-time announcements regarding academic schedules, examinations, cultural festivals, and mandatory parent meetings.
+                </p>
+            </div>
+
+            <!-- Expanded Notice Container -->
+            <div class="notice-container" style="max-width: 950px; margin: 0 auto; background: var(--color-bg-card); padding: 40px 50px; border-radius: 16px; border: 1px solid var(--color-border); box-shadow: 0 20px 40px rgba(0,0,0,0.05);">
+                
+                <!-- Notice 1: Independence Day -->
+                <div class="notice-row" style="padding: 25px 0; border-bottom: 1px solid var(--color-border); display: flex; align-items: center; gap: 25px; flex-wrap: wrap;">
+                    <div class="notice-badge-date" style="background: var(--color-maroon-accent); color: var(--color-gold-light); text-align: center; padding: 15px; border-radius: 10px; min-width: 80px; box-shadow: 0 5px 15px rgba(99,25,35,0.15);">
+                        <span class="day" style="display: block; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 800; line-height: 1;">15</span>
+                        <span class="month" style="display: block; font-size: 0.8rem; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">AUG</span>
+                    </div>
+                    <div class="notice-info" style="flex: 1; min-width: 280px;">
+                        <span style="color: var(--color-gold-accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px;">National Event</span>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-primary-dark); margin-bottom: 6px;">Independence Day Celebration Schedule</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0; line-height: 1.6;">Flag hoisting ceremony will commence strictly at 7:30 AM. Full formal uniform is required for all attending scholars.</p>
+                    </div>
+                    <a href="#" class="btn-outline" style="padding: 10px 22px; font-size: 0.85rem;"><i class="fas fa-file-pdf" style="margin-right: 6px;"></i> PDF Circular</a>
+                </div>
+
+                <!-- Notice 2: First Term Exams -->
+                <div class="notice-row" style="padding: 25px 0; border-bottom: 1px solid var(--color-border); display: flex; align-items: center; gap: 25px; flex-wrap: wrap;">
+                    <div class="notice-badge-date" style="background: var(--color-primary-dark); color: var(--color-gold-accent); text-align: center; padding: 15px; border-radius: 10px; min-width: 80px; box-shadow: 0 5px 15px rgba(50,12,18,0.15);">
+                        <span class="day" style="display: block; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 800; line-height: 1;">10</span>
+                        <span class="month" style="display: block; font-size: 0.8rem; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">SEP</span>
+                    </div>
+                    <div class="notice-info" style="flex: 1; min-width: 280px;">
+                        <span style="color: var(--color-maroon-accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px;">Examination Alert</span>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-primary-dark); margin-bottom: 6px;">First Term Examination Timetable</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0; line-height: 1.6;">Detailed assessment schedules, timings, and syllabus portions for Classes 1 through 10 have been officially released.</p>
+                    </div>
+                    <a href="#" class="btn-outline" style="padding: 10px 22px; font-size: 0.85rem;"><i class="fas fa-file-pdf" style="margin-right: 6px;"></i> PDF Circular</a>
+                </div>
+
+                <!-- Notice 3: Monthly PTM -->
+                <div class="notice-row" style="padding: 25px 0; border-bottom: 1px solid var(--color-border); display: flex; align-items: center; gap: 25px; flex-wrap: wrap;">
+                    <div class="notice-badge-date" style="background: var(--color-maroon-accent); color: var(--color-gold-light); text-align: center; padding: 15px; border-radius: 10px; min-width: 80px; box-shadow: 0 5px 15px rgba(99,25,35,0.15);">
+                        <span class="day" style="display: block; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 800; line-height: 1;">01</span>
+                        <span class="month" style="display: block; font-size: 0.8rem; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">OCT</span>
+                    </div>
+                    <div class="notice-info" style="flex: 1; min-width: 280px;">
+                        <span style="color: var(--color-gold-accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px;">Parent Interaction</span>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-primary-dark); margin-bottom: 6px;">Monthly Parent-Teacher Meeting (PTM)</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0; line-height: 1.6;">Mandatory progress interaction session. Parents are requested to book their individual time slots via the digital portal.</p>
+                    </div>
+                    <a href="#" class="btn-outline" style="padding: 10px 22px; font-size: 0.85rem;"><i class="fas fa-file-pdf" style="margin-right: 6px;"></i> PDF Circular</a>
+                </div>
+
+                <!-- Notice 4: Annual Sports Meet (New Addition) -->
+                <div class="notice-row" style="padding: 25px 0; border-bottom: 1px solid var(--color-border); display: flex; align-items: center; gap: 25px; flex-wrap: wrap;">
+                    <div class="notice-badge-date" style="background: var(--color-primary-dark); color: var(--color-gold-accent); text-align: center; padding: 15px; border-radius: 10px; min-width: 80px; box-shadow: 0 5px 15px rgba(50,12,18,0.15);">
+                        <span class="day" style="display: block; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 800; line-height: 1;">18</span>
+                        <span class="month" style="display: block; font-size: 0.8rem; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">OCT</span>
+                    </div>
+                    <div class="notice-info" style="flex: 1; min-width: 280px;">
+                        <span style="color: var(--color-maroon-accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px;">Athletics & Sports</span>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-primary-dark); margin-bottom: 6px;">Annual Sports Meet & Track Trials</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0; line-height: 1.6;">Registration for inter-house cricket, kabaddi, and archery competitions are now open. Consult physical education instructors.</p>
+                    </div>
+                    <a href="#" class="btn-outline" style="padding: 10px 22px; font-size: 0.85rem;"><i class="fas fa-file-pdf" style="margin-right: 6px;"></i> PDF Circular</a>
+                </div>
+
+                <!-- Notice 5: Science Olympiad Registrations (New Addition) -->
+                <div class="notice-row" style="padding: 25px 0; display: flex; align-items: center; gap: 25px; flex-wrap: wrap;">
+                    <div class="notice-badge-date" style="background: var(--color-maroon-accent); color: var(--color-gold-light); text-align: center; padding: 15px; border-radius: 10px; min-width: 80px; box-shadow: 0 5px 15px rgba(99,25,35,0.15);">
+                        <span class="day" style="display: block; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 800; line-height: 1;">05</span>
+                        <span class="month" style="display: block; font-size: 0.8rem; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">NOV</span>
+                    </div>
+                    <div class="notice-info" style="flex: 1; min-width: 280px;">
+                        <span style="color: var(--color-gold-accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px;">STEM & Olympiad</span>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-primary-dark); margin-bottom: 6px;">National Science Olympiad Enrollment</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0; line-height: 1.6;">Interested students from Classes 3 through 10 may submit their registration forms and syllabus consent to the science desk.</p>
+                    </div>
+                    <a href="#" class="btn-outline" style="padding: 10px 22px; font-size: 0.85rem;"><i class="fas fa-file-pdf" style="margin-right: 6px;"></i> PDF Circular</a>
+                </div>
+
+            </div>
+
+            <!-- Portal Reminder Banner -->
+            <div style="max-width: 950px; margin: 30px auto 0 auto; background: var(--color-primary-dark); color: var(--color-text-light); padding: 30px 40px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-top: 4px solid var(--color-gold-accent); box-shadow: 0 15px 30px rgba(50,12,18,0.12);">
+                <div>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--color-gold-accent); margin-bottom: 5px;">Never Miss an Important Circular</h4>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; margin: 0;">Log into the secure parent portal or mobile app to receive instantaneous push notifications.</p>
+                </div>
+                <a href="/admissions/portal.html" class="btn-gold" style="background: var(--color-gold-accent); color: var(--color-primary-dark) !important; border-color: var(--color-gold-accent);">Access Parent Portal</a>
+            </div>
+
+        </div>
+    </section>
+
+   <special-footer></special-footer>
+</body>
+</html>

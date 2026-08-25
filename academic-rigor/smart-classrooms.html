@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Smart Classrooms | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+            <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/classes2.jpg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+  <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Smart Classrooms</h1>
+            <p class="page-hero-subtitle">Seamlessly integrating 21st-century technology to transform complex concepts into interactive learning experiences.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="pedagogy.html">Pedagogy</a></li>
+                <li><a href="early-years.html">Early Years</a></li>
+                <li><a href="primary.html">Primary</a></li>
+                <li><a href="secondary.html">Secondary</a></li>
+                <li><a href="junior-college.html">Junior College</a></li>
+                <li><a href="smart-classrooms.html" class="active">Smart Classrooms</a></li>
+                <li><a href="assessment.html">Assessment</a></li>
+            </ul>
+        </div>
+    </div>
+
+ <!-- =========================
+         SMART CLASSROOMS CONTENT (LIGHT BACKGROUND UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light" style="position: relative; overflow: hidden;">
+        
+        <div class="container" style="position: relative; z-index: 2;">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Technological Integration</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Learning in Immersive High Definition</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    The modern world demands modern intelligence tools. At Shri Balaji, our classrooms are fully equipped with state-of-the-art digital infrastructure designed to keep young minds fiercely engaged.
+                </p>
+            </div>
+
+            <!-- Main Editorial Split Narrative with Framed Image -->
+            <div class="about-split" style="align-items: center; margin-bottom: 70px;">
+                
+                <!-- Left Image Column with Gold Offset Frame -->
+                <div style="position: relative; padding-right: 20px;">
+                    <div style="position: absolute; top: 15px; left: 15px; width: 100%; height: 100%; border: 2px solid var(--color-gold-accent); border-radius: 12px; z-index: 1;"></div>
+                    <img src="/assets/images/classes2.jpg" alt="Digital Smart Classroom" style="width: 100%; height: 420px; object-fit: cover; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.12); position: relative; z-index: 2;" onerror="this.src='https://placehold.co/600x400/D4A359/320C12?text=Smart+Classrooms';">
+                </div>
+
+                <!-- Right Text Column -->
+                <div style="padding-left: 20px;">
+                    <span style="color: var(--color-maroon-accent); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 10px;">Next-Gen Infrastructure</span>
+                    <h3 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-primary-dark); line-height: 1.2; margin-bottom: 20px;">Transcending Traditional Blackboards</h3>
+                    
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px;">
+                        By effectively integrating high-definition touch smart boards and interactive audio-visual modules into our daily curriculum, we transcend traditional flat textbooks. 
+                    </p>
+                    
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 25px;">
+                        This immersive instructional strategy ensures far deeper cognitive retention, especially in complex conceptual disciplines like quantum physics, cellular biology, and advanced calculus.
+                    </p>
+
+                    <div style="background: var(--color-bg-card); padding: 20px; border-radius: 8px; border-left: 4px solid var(--color-gold-accent); border: 1px solid var(--color-border); box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+                        <p style="font-family: var(--font-editorial); font-style: italic; color: var(--color-primary-dark); font-size: 1.05rem; margin: 0;">
+                            "Technology is not just a tool; it is a lens that brings abstract universe laws into plain, vivid sight."
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- The 4-Card Digital Ecosystem Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px;">
+                
+                <!-- Card 1 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden; transition: transform 0.3s ease;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-satellite" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 12px; color: var(--color-primary-dark);">Visual Concept Mapping</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Translating complex abstract theories into stunning 3D visual simulations that are instantly comprehensible and unforgettable.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden; transition: transform 0.3s ease;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-maroon-accent);"></div>
+                    <i class="fas fa-hand-pointer" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-maroon-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 12px; color: var(--color-primary-dark);">Interactive Problem Solving</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Students actively step up to interact directly with smart boards, transforming math and science drills into dynamic group challenges.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden; transition: transform 0.3s ease;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-laptop-code" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 12px; color: var(--color-primary-dark);">Digital Literacy Labs</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Dedicated computer labs ensuring all scholars build robust fluency in 21st-century software, data handling, and programming logic.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; position: relative; overflow: hidden; transition: transform 0.3s ease;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-maroon-accent);"></div>
+                    <i class="fas fa-cloud-upload-alt" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-maroon-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 12px; color: var(--color-primary-dark);">Cloud-Connected Portals</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">Assignments, digital notes, and performance evaluations synced securely online so parents stay seamlessly connected to progress.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+  <special-footer></special-footer>
+</body>
+</html>

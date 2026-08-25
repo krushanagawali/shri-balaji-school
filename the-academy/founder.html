@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founder's Vision | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+        <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/school-building.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Founder's Vision</h1>
+            <p class="page-hero-subtitle">"We build character first, and scholars second."</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="heritage.html">Heritage</a></li>
+                <li><a href="founder.html" class="active">Founder's Vision</a></li>
+                <li><a href="philosophy.html">Philosophy</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="academic-leadership.html">Academic Leadership</a></li>
+                <li><a href="managing-council.html">Managing Council</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =========================
+         2. FOUNDER'S VISION CONTENT (10/10 EDITORIAL UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-peach">
+        <div class="container">
+            <div class="about-split" style="align-items: flex-start;">
+                
+                <!-- Premium Framed Image -->
+                <div style="position: sticky; top: 140px;">
+                    <div style="position: relative; padding-bottom: 20px; padding-right: 20px;">
+                        <!-- Gold offset frame -->
+                        <div style="position: absolute; top: 20px; left: 20px; width: 100%; height: 100%; border: 2px solid var(--color-gold-accent); border-radius: 8px; z-index: 1;"></div>
+                        <!-- Main Image -->
+                        <img src="/assets/images/01 Warokar Sir.jpg" alt="Founder President Shri Vilasji Warokar" style="width: 100%; border-radius: 8px; box-shadow: 0 30px 60px rgba(0,0,0,0.15); position: relative; z-index: 2;" onerror="this.src='https://placehold.co/600x700/320C12/D4A359?text=President+Portrait';">
+                    </div>
+                    <div style="margin-top: 25px; text-align: center; position: relative; z-index: 3;">
+                        <h4 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.6rem; margin-bottom: 5px;">Vilasji S. Warokar</h4>
+                        <span style="color: var(--color-gold-accent); font-weight: 800; font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase;">Founder & President</span>
+                    </div>
+                </div>
+
+                <!-- Expanded Editorial Text -->
+                <div style="padding-left: 20px;">
+                    <span class="section-subtitle">President's Message</span>
+                    <h2 class="section-title" style="margin-bottom: 30px; font-size: 2.8rem; line-height: 1.2;">Empowering the Future of Rural Maharashtra</h2>
+                    
+                    <p style="color: var(--color-primary-dark); font-weight: 700; margin-bottom: 25px; font-size: 1.15rem; line-height: 1.8;">
+                        Education, in its truest and purest form, is the great equalizer. When we established Shri Balaji English School in 1998, we recognized a profound truth: intellect and potential are distributed equally across urban and rural landscapes, but opportunity is not. 
+                    </p>
+                    
+                    <p style="color: var(--color-text-muted); margin-bottom: 25px; font-size: 1.05rem; line-height: 1.8;">
+                        Our vision was relentless and clear: to build an institution that permanently strips away geographical disadvantages. We engineered an environment where a child from Wadegaon has immediate access to the exact same sophisticated digital tools, the same caliber of elite sports coaching, and the same rigorous CBSE-pattern syllabus as a student in a major metropolitan academy.
+                    </p>
+
+                    <p style="color: var(--color-text-muted); margin-bottom: 40px; font-size: 1.05rem; line-height: 1.8;">
+                        But true education extends far beyond academics. Our profound commitment is to absolute moral integrity. We are not merely teaching our scholars how to pass examinations—we are forging future leaders. Leaders who are intellectually brilliant, physically resilient, and deeply grounded in their cultural heritage and ethical responsibility.
+                    </p>
+
+                    <!-- The Three Pillars Grid -->
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px;">
+                        <div style="background: var(--color-bg-card); padding: 25px; border-radius: 8px; border-top: 3px solid var(--color-gold-accent); box-shadow: 0 10px 20px rgba(0,0,0,0.03);">
+                            <i class="fas fa-book-reader" style="color: var(--color-maroon-accent); font-size: 1.8rem; margin-bottom: 15px;"></i>
+                            <h4 style="font-family: var(--font-serif); color: var(--color-primary-dark); margin-bottom: 10px; font-size: 1.1rem;">Academic Rigor</h4>
+                            <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6; margin: 0;">Uncompromising dedication to the CBSE framework, yielding 13 consecutive years of 100% board success.</p>
+                        </div>
+                        <div style="background: var(--color-bg-card); padding: 25px; border-radius: 8px; border-top: 3px solid var(--color-gold-accent); box-shadow: 0 10px 20px rgba(0,0,0,0.03);">
+                            <i class="fas fa-balance-scale" style="color: var(--color-maroon-accent); font-size: 1.8rem; margin-bottom: 15px;"></i>
+                            <h4 style="font-family: var(--font-serif); color: var(--color-primary-dark); margin-bottom: 10px; font-size: 1.1rem;">Moral Integrity</h4>
+                            <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6; margin: 0;">Instilling deep-rooted discipline, respect, and cultural values that guide our students for a lifetime.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlighted Promise Quote -->
+                    <div style="background: var(--color-primary-dark); padding: 40px; border-radius: 12px; position: relative; overflow: hidden; box-shadow: 0 20px 40px rgba(50, 12, 18, 0.15);">
+                        <i class="fas fa-quote-left" style="position: absolute; top: 20px; left: 20px; font-size: 5rem; color: var(--color-gold-accent); opacity: 0.1;"></i>
+                        <p style="font-family: var(--font-editorial); color: var(--color-gold-light); font-size: 1.3rem; font-style: italic; line-height: 1.8; position: relative; z-index: 2; margin: 0;">
+                            "To the parents entrusting us with their children's future, my promise to you is simple and unwavering: We will treat them, teach them, and protect them as our own."
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <special-footer></special-footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Athletics & Sports | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.8), rgba(50, 12, 18, 0.95)), url('/assets/images/sports.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 800px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+  <special-header></special-header>
+    
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Elite Athletics</h1>
+            <p class="page-hero-subtitle">Forging resilience, teamwork, and leadership through an unmatched commitment to sports infrastructure.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="virtual-tour.html">Virtual Tour</a></li>
+                <li><a href="athletics.html" class="active">Athletics & Sports</a></li>
+                <li><a href="arts.html">Arts & Culture</a></li>
+                <li><a href="innovation.html">Innovation Labs</a></li>
+                <li><a href="health.html">Health & Safety</a></li>
+                <li><a href="transport.html">Transport</a></li>
+            </ul>
+        </div>
+    </div>
+
+<!-- =========================
+         ATHLETICS CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Championship Pedigree & Infrastructure</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Developing Global Athletes & Leaders</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    We firmly believe that physical vitality, grit, and a competitive spirit are fundamental to lifelong leadership. To ensure this, our parent institution invests nearly <strong>₹20 lakh annually</strong> into unparalleled sports infrastructure and professional coaching.
+                </p>
+            </div>
+
+            <!-- Bento Grid: Cricket & Archery -->
+            <div class="bento-grid" style="margin-bottom: 50px;">
+                
+                <!-- Large Feature: Cricket -->
+                <div class="bento-item large" style="min-height: 380px;">
+                    <img src="/assets/images/sports.jpeg" alt="International Cricket Success" onerror="this.src='https://placehold.co/800x500/320C12/D4A359?text=International+Cricket';">
+                    <div class="bento-overlay" style="padding: 40px;">
+                        <span class="bento-tag">International Excellence</span>
+                        <h3 class="bento-title" style="font-size: 2rem; margin-bottom: 12px;">Cricket Champions & Global Arenas</h3>
+                        <p class="bento-desc" style="font-size: 1.05rem; line-height: 1.7; max-width: 90%;">
+                            Our elite cricket squad has achieved majestic international victories, proudly competing against national-level touring teams from <strong>Nepal, Afghanistan, Bangladesh, and Bhutan</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Archery Feature -->
+                <div class="bento-item" style="min-height: 380px;">
+                    <img src="/assets/images/rohan.jpeg" alt="Archery Champions" onerror="this.src='https://placehold.co/600x500/320C12/D4A359?text=National+Archery';">
+                    <div class="bento-overlay" style="padding: 40px;">
+                        <span class="bento-tag">Precision Sports</span>
+                        <h3 class="bento-title" style="font-size: 1.8rem; margin-bottom: 12px;">National Archery Glory</h3>
+                        <p class="bento-desc" style="font-size: 1rem; line-height: 1.6;">
+                            Home to scholar <strong>Rohan Chincholkar</strong>: Ranked <strong>1st in Maharashtra, 3rd in India</strong>, and proud Bronze Medalist at the prestigious Varanasi National Championship.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- The 4-Card Expanded Sports Discipline Grid (New 10/10 Upgrade) -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-bottom: 50px;">
+                
+                <!-- Discipline 1 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-running text-gold" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Traditional & Team Sports</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
+                        Our expansive playground features professionally maintained arenas for Kabaddi, Kho-Kho, and comprehensive track & field athletics.
+                    </p>
+                </div>
+
+                <!-- Discipline 2 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-maroon-accent);"></div>
+                    <i class="fas fa-medal text-gold" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-maroon-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">District Lathi Dominance</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
+                        Preserving cultural martial arts heritage, our students regularly capture championship gold medals at the Akola District Lathi Competitions.
+                    </p>
+                </div>
+
+                <!-- Discipline 3 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-gold-accent);"></div>
+                    <i class="fas fa-dumbbell text-gold" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-gold-accent);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Expert Biomechanics Coaching</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
+                        Dedicated physical education instructors teach not just the rules of the game, but advanced movement mechanics, strategy, and injury prevention.
+                    </p>
+                </div>
+
+                <!-- Discipline 4 -->
+                <div style="background: var(--color-bg-card); padding: 40px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0,0,0,0.03); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--color-primary-dark);"></div>
+                    <i class="fas fa-heartbeat text-gold" style="font-size: 2.5rem; margin-bottom: 20px; display: block; color: var(--color-primary-dark);"></i>
+                    <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.3rem; margin-bottom: 12px;">Health & Stamina Tracking</h3>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
+                        Regular physical fitness evaluations ensuring every student maintains balanced stamina, agility, and lifelong cardiovascular health.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Investment Highlight Footer Box -->
+            <div style="background: var(--color-primary-dark); color: var(--color-text-light); padding: 40px 50px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; border-top: 4px solid var(--color-gold-accent); box-shadow: 0 20px 40px rgba(50,12,18,0.15);">
+                <div>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-gold-accent); margin-bottom: 8px;">Backed by a ₹20 Lakh Annual Sports Commitment</h3>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 1rem; margin: 0; max-width: 700px;">We invest heavily in professional gear, pitch maintenance, and travel funding so rural athletes face zero barriers on their road to national medals.</p>
+                </div>
+                <a href="/admissions/portal.html" class="btn-gold" style="background: var(--color-gold-accent); color: var(--color-primary-dark) !important; border-color: var(--color-gold-accent);">Join Our Championship Ranks</a>
+            </div>
+
+        </div>
+    </section>
+
+    <special-footer></special-footer>
+</body>
+</html>

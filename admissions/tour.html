@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Campus Tour | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/components.js" defer></script>
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/school-building.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Book a Campus Tour</h1>
+            <p class="page-hero-subtitle">Walk our halls, witness our smart classrooms, and experience the Shri Balaji difference firsthand.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="process.html">Process</a></li>
+                <li><a href="eligibility.html">Eligibility</a></li>
+                <li><a href="fees.html">Fees & Scholarships</a></li>
+                <li><a href="tour.html" class="active">Campus Tour</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="portal.html" >Apply Now</a></li>
+            </ul>
+        </div>
+    </div>
+
+<!-- =========================
+         TOUR CONTENT (LIGHT BACKGROUND UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-bg-light" style="position: relative; overflow: hidden;">
+        
+        <div class="container" style="position: relative; z-index: 2;">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Experience The Atmosphere</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Schedule Your Physical Campus Tour</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    Words and pictures on a website can only convey so much. We warmly invite parents and prospective students to physically walk our campus, speak directly with our senior faculty, and inspect our elite sports and technological facilities.
+                </p>
+            </div>
+
+            <!-- Main Editorial Split Narrative -->
+            <div class="about-split" style="align-items: center; margin-bottom: 50px;">
+                
+                <!-- Left Details Column -->
+                <div style="padding-right: 20px;">
+                    <span style="color: var(--color-maroon-accent); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 10px;">Open Door Policy</span>
+                    <h3 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-primary-dark); line-height: 1.2; margin-bottom: 25px;">Walk Our Halls and Witness Excellence</h3>
+                    
+                    <!-- Visiting Hours Box -->
+                    <div style="background: var(--color-bg-card); padding: 25px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 20px rgba(0,0,0,0.03); margin-bottom: 25px;">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 15px; color: var(--color-primary-dark); display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-clock" style="color: var(--color-gold-accent);"></i> Visiting Hours
+                        </h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.98rem; margin-bottom: 8px; display: flex; justify-content: space-between;">
+                            <span>Monday to Friday:</span> <strong style="color: var(--color-primary-dark);">9:00 AM - 1:00 PM</strong>
+                        </p>
+                        <p style="color: var(--color-text-muted); font-size: 0.98rem; margin: 0; display: flex; justify-content: space-between;">
+                            <span>Saturday:</span> <strong style="color: var(--color-primary-dark);">9:00 AM - 11:30 AM</strong>
+                        </p>
+                    </div>
+
+                    <!-- Location Box -->
+                    <div style="background: var(--color-bg-card); padding: 25px 30px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 20px rgba(0,0,0,0.03);">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.3rem; margin-bottom: 12px; color: var(--color-primary-dark); display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--color-maroon-accent);"></i> Official Campus Location
+                        </h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.98rem; line-height: 1.6; margin: 0;">
+                            Shree Balaji Convent & Junior College, Wadegaon, Taluka Balapur, District Akola, Maharashtra - 444502
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Map Column -->
+                <div>
+                    <div class="map-frame-container" style="margin-top: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-border); box-shadow: 0 20px 40px rgba(0,0,0,0.08);">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d192.10976400180965!2d76.84322492501892!3d20.57999319516225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd0cab6b4b86b97%3A0x255a6ff87d25e10f!2sShree%20Balaji%20Convent%20%26%20Junior%20College!5e1!3m2!1sen!2sin!4v1785504721825!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="420" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Tour Footer Banner -->
+            <div style="background: var(--color-primary-dark); color: var(--color-text-light); padding: 35px 40px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-top: 4px solid var(--color-gold-accent); box-shadow: 0 15px 30px rgba(50,12,18,0.12);">
+                <div>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-gold-accent); margin-bottom: 6px;">Plan Your Visit in Advance</h4>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem; margin: 0;">Book your time slot online so our senior counselors can reserve dedicated attention for your family.</p>
+                </div>
+                <a href="portal.html" class="btn-gold" style="background: var(--color-gold-accent); color: var(--color-primary-dark) !important; border-color: var(--color-gold-accent); padding: 15px 35px; font-size: 1rem;">Confirm a Visiting Time Slot &rarr;</a>
+            </div>
+
+        </div>
+    </section>
+
+   <special-footer></special-footer>
+</body>
+</html>

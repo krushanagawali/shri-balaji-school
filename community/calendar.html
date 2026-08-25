@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Calendar | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/classes.jpg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Academic Calendar</h1>
+            <p class="page-hero-subtitle">A comprehensive schedule of academic terms, holidays, and major institutional events.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <ul class="sub-nav-links">
+                <li><a href="notices.html">Notice Board</a></li>
+                <li><a href="calendar.html" class="active">Academic Calendar</a></li>
+                <li><a href="pta.html">PTA</a></li>
+                <li><a href="booklists.html">Booklists & Uniforms</a></li>
+                <li><a href="alumni.html">Alumni Network</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =========================
+         CALENDAR CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-peach">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <span class="section-subtitle">Schedule 2026-2027</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Master Academic Term Overview</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    Plan your family's year around our meticulously structured educational calendar, balancing rigorous academic semesters with vibrant cultural and athletic milestones.
+                </p>
+            </div>
+
+            <!-- Central Calendar Card Container -->
+            <div style="max-width: 1000px; margin: 0 auto; background: var(--color-bg-card); padding: 50px 60px; border-radius: 16px; border: 1px solid var(--color-border); box-shadow: 0 20px 50px rgba(0,0,0,0.06); position: relative; overflow: hidden;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: linear-gradient(90deg, var(--color-maroon-accent), var(--color-gold-accent));"></div>
+
+                <!-- 2-Column Term Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 50px; margin-bottom: 40px;">
+                    
+                    <!-- Term I Column -->
+                    <div style="background: var(--color-bg-light); padding: 35px 30px; border-radius: 12px; border: 1px solid var(--color-border);">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-maroon-accent); margin-bottom: 20px; border-bottom: 3px solid var(--color-gold-accent); padding-bottom: 12px; display: flex; justify-content: space-between; align-items: center;">
+                            <span>Term I</span>
+                            <span style="font-size: 0.85rem; font-family: var(--font-sans); color: var(--color-text-muted); font-weight: 700;">June – Oct</span>
+                        </h4>
+                        
+                        <ul style="list-style: none; padding: 0; color: var(--color-text-muted); font-size: 1.05rem; line-height: 2.4; margin: 0;">
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">School Reopening:</strong> June 15
+                            </li>
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding: 8px 0;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Unit Test I:</strong> August Week 2
+                            </li>
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding: 8px 0;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Bal Mahotsav:</strong> September
+                            </li>
+                            <li style="display: flex; align-items: center; padding-top: 8px;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">First Term Exams:</strong> October
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Term II Column -->
+                    <div style="background: var(--color-bg-light); padding: 35px 30px; border-radius: 12px; border: 1px solid var(--color-border);">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-maroon-accent); margin-bottom: 20px; border-bottom: 3px solid var(--color-gold-accent); padding-bottom: 12px; display: flex; justify-content: space-between; align-items: center;">
+                            <span>Term II</span>
+                            <span style="font-size: 0.85rem; font-family: var(--font-sans); color: var(--color-text-muted); font-weight: 700;">Nov – April</span>
+                        </h4>
+                        
+                        <ul style="list-style: none; padding: 0; color: var(--color-text-muted); font-size: 1.05rem; line-height: 2.4; margin: 0;">
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Diwali Vacation:</strong> November
+                            </li>
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding: 8px 0;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Annual Sports Meet:</strong> December
+                            </li>
+                            <li style="display: flex; align-items: center; border-bottom: 1px dashed var(--color-border); padding: 8px 0;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Board Prelims:</strong> January
+                            </li>
+                            <li style="display: flex; align-items: center; padding-top: 8px;">
+                                <i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 12px; font-size: 1.1rem;"></i> 
+                                <strong style="color: var(--color-primary-dark); margin-right: 8px;">Final Annual Exams:</strong> March
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+                
+                <!-- Footer Download Action Bar -->
+                <div class="text-center" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--color-border); display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+                    <div style="text-align: left;">
+                        <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-primary-dark); margin-bottom: 4px;">Need the Printable Version?</h4>
+                        <p style="color: var(--color-text-muted); font-size: 0.9rem; margin: 0;">Download the complete master calendar PDF including holiday lists and PTM dates.</p>
+                    </div>
+                    <a href="#" class="btn-gold" style="padding: 15px 35px; font-size: 1rem; box-shadow: 0 10px 25px rgba(212,163,89,0.3);"><i class="fas fa-download" style="margin-right: 8px;"></i> Download Full Master Calendar (PDF)</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+   <special-footer></special-footer>
+</body>
+</html>

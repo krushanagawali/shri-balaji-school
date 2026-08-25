@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Heritage | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+        <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/school-building.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .editorial-timeline {
+            border-left: 2px solid var(--color-gold-accent);
+            padding-left: 40px;
+            margin-left: 20px;
+        }
+        .timeline-node {
+            position: relative;
+            margin-bottom: 60px;
+        }
+        .timeline-node::before {
+            content: '';
+            position: absolute;
+            left: -49px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--color-bg-light);
+            border: 4px solid var(--color-maroon-accent);
+        }
+        .year-tag {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            color: var(--color-gold-accent);
+            line-height: 1;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+   <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Our Heritage & Legacy</h1>
+            <p class="page-hero-subtitle">A journey of perseverance, excellence, and building a foundation since 1998.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <!-- UPDATED SUB-NAV LINKS TO NEW PAGES -->
+            <ul class="sub-nav-links">
+                <li><a href="heritage.html" class="active">Heritage</a></li>
+                <li><a href="founder.html">Founder's Vision</a></li>
+                <li><a href="philosophy.html">Philosophy</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="academic-leadership.html">Academic Leadership</a></li>
+                <li><a href="managing-council.html">Managing Council</a></li>
+            </ul>
+        </div>
+    </div>
+
+ <!-- =========================
+         1. HERITAGE & LEGACY (EXPANDED 10/10 EDITION)
+    ========================== -->
+    <section class="section-padding bg-bg-light">
+        <div class="container">
+            <div class="about-split" style="align-items: flex-start;">
+                
+                <!-- Sticky Left Column -->
+                <div style="position: sticky; top: 140px;">
+                    <span class="section-subtitle">Our History & Evolution</span>
+                    <h2 class="section-title" style="font-size: 3rem; line-height: 1.15; margin-bottom: 25px;">A Journey of Unyielding Perseverance</h2>
+                    <p style="color: var(--color-text-muted); font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px;">
+                        Great institutions are not built overnight. They are forged through decades of unwavering commitment, vision, and sacrifice. 
+                    </p>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 35px;">
+                        From a single humble room with just 8 pioneering students, Shri Balaji English School has steadily evolved into Wadegaon's most prestigious academic ecosystem—shaping leaders, athletes, and innovators for over 28 years.
+                    </p>
+                    <div style="background: var(--color-bg-card); border-left: 4px solid var(--color-gold-accent); padding: 25px; border-radius: 0 8px 8px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                        <p style="font-family: var(--font-editorial); font-style: italic; color: var(--color-primary-dark); font-size: 1.1rem; margin: 0;">
+                            "We didn't just build a school; we built a launchpad for rural children to conquer the global stage."
+                        </p>
+                        <span style="display: block; margin-top: 10px; font-size: 0.85rem; font-weight: 700; color: var(--color-maroon-accent); text-transform: uppercase; letter-spacing: 1px;">- Managing Council</span>
+                    </div>
+                </div>
+                
+                <!-- Expanded Rich Editorial Timeline -->
+                <div class="editorial-timeline" style="display: flex; flex-direction: column; gap: 50px;">
+                    
+                    <!-- 1998 -->
+                    <div class="timeline-node reveal" style="background: var(--color-bg-card); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 15px 35px rgba(0,0,0,0.03); position: relative;">
+                        <div class="year-tag" style="background: var(--color-primary-dark); color: var(--color-gold-accent); padding: 6px 16px; border-radius: 20px; font-weight: 800; display: inline-block; margin-bottom: 15px; font-family: var(--font-serif); letter-spacing: 1px;">1998</div>
+                        <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.6rem; margin-bottom: 12px;">The Humble Genesis & Vision</h3>
+                        <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 15px;">
+                            Established under the aegis of <strong>Shri Balaji Yuvak Krida Mandal</strong>, founded through the visionary resolve of President <strong>Shri Vilasji Sukhdevrao Warokar</strong>. Recognizing the lack of elite English-medium infrastructure in rural Maharashtra, the institution opened its doors with a modest cohort of just 8 students.
+                        </p>
+                        <ul style="list-style: none; padding: 0; color: var(--color-text-muted); font-size: 0.95rem; display: flex; flex-direction: column; gap: 8px;">
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Founded on strict ethical principles and community service.</li>
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Pioneer batch of 8 students laying the foundation of discipline.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 2004 -->
+                    <div class="timeline-node reveal" style="background: var(--color-bg-card); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 15px 35px rgba(0,0,0,0.03); position: relative;">
+                        <div class="year-tag" style="background: var(--color-primary-dark); color: var(--color-gold-accent); padding: 6px 16px; border-radius: 20px; font-weight: 800; display: inline-block; margin-bottom: 15px; font-family: var(--font-serif); letter-spacing: 1px;">2004</div>
+                        <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.6rem; margin-bottom: 12px;">Structural & Academic Expansion</h3>
+                        <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 15px;">
+                            Marked a pivotal turning point as full-scale primary and secondary classes officially commenced. To match metropolitan standards, the management recruited elite M.Sc. and B.Ed. subject matter experts, codifying the rigorous CBSE-pattern curriculum that defines our scholastic edge today.
+                        </p>
+                        <ul style="list-style: none; padding: 0; color: var(--color-text-muted); font-size: 0.95rem; display: flex; flex-direction: column; gap: 8px;">
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Introduction of advanced laboratory and library frameworks.</li>
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Rapid scaling past 250 enrolled students.</li>
+                        </ul>
+                    </div>
+
+                    <!-- 2013 -->
+                    <div class="timeline-node reveal" style="background: var(--color-bg-card); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 15px 35px rgba(0,0,0,0.03); position: relative;">
+                        <div class="year-tag" style="background: var(--color-maroon-accent); color: var(--color-gold-light); padding: 6px 16px; border-radius: 20px; font-weight: 800; display: inline-block; margin-bottom: 15px; font-family: var(--font-serif); letter-spacing: 1px;">2013 - Present</div>
+                        <h3 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 1.6rem; margin-bottom: 12px;">The Unbroken Era of 100% Success</h3>
+                        <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 15px;">
+                            This year marked the beginning of our legendary, unbroken 13-year streak of <strong>100% pass rates</strong> in the Class 10 Board Examinations. This milestone cemented Shri Balaji English School's reputation as a powerhouse of academic consistency, where every single student succeeds.
+                        </p>
+                        <ul style="list-style: none; padding: 0; color: var(--color-text-muted); font-size: 0.95rem; display: flex; flex-direction: column; gap: 8px;">
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> 13 consecutive years of flawless board results.</li>
+                            <li><i class="fas fa-check-circle" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Multiple district and state rank holders.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Today -->
+                    <div class="timeline-node reveal" style="background: linear-gradient(135deg, var(--color-primary-dark), #1a0609); color: white; padding: 40px; border-radius: 12px; border: 1px solid var(--color-gold-accent); box-shadow: 0 20px 40px rgba(50,12,18,0.2); position: relative;">
+                        <div class="year-tag" style="background: var(--color-gold-accent); color: var(--color-primary-dark); padding: 6px 16px; border-radius: 20px; font-weight: 800; display: inline-block; margin-bottom: 15px; font-family: var(--font-serif); letter-spacing: 1px;">The Future</div>
+                        <h3 style="font-family: var(--font-serif); color: var(--color-gold-accent); font-size: 1.6rem; margin-bottom: 12px;">A Global Ecosystem & Junior College</h3>
+                        <p style="color: rgba(255,255,255,0.85); line-height: 1.8; margin-bottom: 15px;">
+                            Today, we empower over 1,000 scholars. Powered by high-definition digital smart classrooms, international cricket triumphs, and national archery medals, we stand on the threshold of our next great leap: <strong>Junior College (Classes 11 & 12)</strong>.
+                        </p>
+                        <ul style="list-style: none; padding: 0; color: rgba(255,255,255,0.8); font-size: 0.95rem; display: flex; flex-direction: column; gap: 8px;">
+                            <li><i class="fas fa-star" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Over 1,000 active scholars on campus.</li>
+                            <li><i class="fas fa-star" style="color: var(--color-gold-accent); margin-right: 8px;"></i> Upcoming IIT-JEE, NEET, and NDA specialized higher secondary wings.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <special-footer></special-footer>
+</body>
+</html>

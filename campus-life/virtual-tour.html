@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Campus Tour | Shri Balaji English Primary & Secondary School</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
+        <script src="/components.js" defer></script>
+
+
+    <style>
+        .page-hero {
+            padding: 180px 0 100px 0;
+            background: linear-gradient(rgba(50, 12, 18, 0.85), rgba(50, 12, 18, 0.95)), url('/assets/images/school-building.jpeg') center center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--color-text-light);
+            text-align: center;
+        }
+        .page-hero-title {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--color-gold-accent);
+            margin-bottom: 20px;
+        }
+        .page-hero-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.8);
+        }
+        .sub-nav-bar {
+            background: var(--color-bg-card);
+            border-bottom: 1px solid var(--color-border);
+                       top: 145px;
+            z-index: 900;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            overflow-x: auto;
+            white-space: nowrap;
+            transition: top 0.3s ease;
+        }
+        #main-navbar.scrolled ~ .sub-nav-bar { top: 115px !important; }
+        .sub-nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            list-style: none;
+        }
+        .sub-nav-links a {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+        }
+        .sub-nav-links a:hover { color: var(--color-maroon-accent); }
+        .sub-nav-links a.active {
+            color: var(--color-maroon-accent);
+            border-bottom: 2px solid var(--color-maroon-accent);
+            padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+            .sub-nav-bar { top: 94px !important; }
+            #main-navbar.scrolled ~ .sub-nav-bar { top: 78px !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <special-header></special-header>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-hero-title">Virtual Campus Tour</h1>
+            <p class="page-hero-subtitle">Explore the architecture, grounds, and vibrant spaces where our scholars learn, play, and grow.</p>
+        </div>
+    </header>
+
+    <!-- IN-PAGE STICKY NAV -->
+    <div class="sub-nav-bar">
+        <div class="container">
+            <!-- NEW SUB-NAV FOR CAMPUS LIFE -->
+            <ul class="sub-nav-links">
+                <li><a href="virtual-tour.html" class="active">Virtual Tour</a></li>
+                <li><a href="athletics.html">Athletics & Sports</a></li>
+                <li><a href="arts.html">Arts & Culture</a></li>
+                <li><a href="innovation.html">Innovation Labs</a></li>
+                <li><a href="health.html">Health & Safety</a></li>
+                <li><a href="transport.html">Transport</a></li>
+            </ul>
+        </div>
+    </div>
+
+  <!-- =========================
+         VIRTUAL TOUR CONTENT (10/10 MASTERCLASS UPGRADE)
+    ========================== -->
+    <section class="section-padding bg-peach">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center" style="margin-bottom: 50px;">
+                <span class="section-subtitle">Visual Glimpses & Infrastructure</span>
+                <h2 class="section-title" style="font-size: 3rem; margin-bottom: 20px;">Experience The Campus In Motion</h2>
+                <p style="color: var(--color-text-muted); max-width: 800px; margin: 0 auto; font-size: 1.15rem; line-height: 1.8;">
+                    From high-definition smart classrooms to professional cricket pitches and archery ranges, explore the expansive environment that makes Shri Balaji English School exceptional.
+                </p>
+            </div>
+            
+            <!-- Campus Zone Highlight Grid (New 10/10 Addition) -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; margin-bottom: 60px;">
+                
+                <!-- Zone 1 -->
+                <div style="background: var(--color-bg-card); padding: 30px 25px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 25px rgba(0,0,0,0.03); text-align: left;">
+                    <i class="fas fa-chalkboard-teacher" style="font-size: 2rem; color: var(--color-gold-accent); margin-bottom: 15px; display: block;"></i>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-primary-dark); margin-bottom: 10px;">Smart Digital Studios</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.6; margin: 0;">Air-conditioned classrooms outfitted with touch-enabled smart boards and high-definition audio systems.</p>
+                </div>
+
+                <!-- Zone 2 -->
+                <div style="background: var(--color-bg-card); padding: 30px 25px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 25px rgba(0,0,0,0.03); text-align: left;">
+                    <i class="fas fa-futbol" style="font-size: 2rem; color: var(--color-maroon-accent); margin-bottom: 15px; display: block;"></i>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-primary-dark); margin-bottom: 10px;">Athletic Grounds</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.6; margin: 0;">Expansive sports fields hosting professional cricket nets, football turfs, and dedicated archery tracks.</p>
+                </div>
+
+                <!-- Zone 3 -->
+                <div style="background: var(--color-bg-card); padding: 30px 25px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 25px rgba(0,0,0,0.03); text-align: left;">
+                    <i class="fas fa-flask" style="font-size: 2rem; color: var(--color-gold-accent); margin-bottom: 15px; display: block;"></i>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-primary-dark); margin-bottom: 10px;">Science Laboratories</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.6; margin: 0;">Fully equipped Physics, Chemistry, and Biology labs designed for safe, hands-on experiential discovery.</p>
+                </div>
+
+                <!-- Zone 4 -->
+                <div style="background: var(--color-bg-card); padding: 30px 25px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: 0 10px 25px rgba(0,0,0,0.03); text-align: left;">
+                    <i class="fas fa-book-reader" style="font-size: 2rem; color: var(--color-primary-dark); margin-bottom: 15px; display: block;"></i>
+                    <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-primary-dark); margin-bottom: 10px;">Resource Library</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.92rem; line-height: 1.6; margin: 0;">Thousands of volumes, encyclopedias, and digital research terminals housed in a quiet, sunlit hall.</p>
+                </div>
+
+            </div>
+
+            <!-- Infinite Scroll Gallery Marquee -->
+            <div class="gallery-marquee-wrap" style="margin-bottom: 60px; position: relative;">
+                <div class="gallery-marquee-track">
+                    <img src="/assets/images/gallery1.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+1';">
+                    <img src="/assets/images/gallery2.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+2';">
+                    <img src="/assets/images/gallery3.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+3';">
+                    <img src="/assets/images/gallery4.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+4';">
+                    <img src="/assets/images/gallery5.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+5';">
+                    <img src="/assets/images/gallery6.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+6';">
+                    <!-- Duplicates for seamless scroll -->
+                    <img src="/assets/images/gallery1.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+1';">
+                    <img src="/assets/images/gallery2.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+2';">
+                    <img src="/assets/images/gallery3.jpeg" class="gallery-card-img" alt="Gallery" onerror="this.src='https://placehold.co/320x220/320C12/D4A359?text=Gallery+3';">
+                </div>
+            </div>
+            
+            <!-- Book a Physical Tour Split Card with Live Map -->
+            <div class="about-split" style="background: var(--color-bg-card); padding: 50px; border-radius: 16px; border: 1px solid var(--color-border); box-shadow: 0 20px 40px rgba(0,0,0,0.05); align-items: center;">
+                <div>
+                    <span style="color: var(--color-gold-accent); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; display: block; margin-bottom: 10px;">Plan Your Visit</span>
+                    <h3 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-primary-dark); margin-bottom: 20px;">Book a Guided Physical Tour</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 25px;">
+                        Words and digital images can only show so much. We warmly invite parents and prospective students to walk our campus, witness live classes in action, and inspect our world-class facilities firsthand with our senior faculty.
+                    </p>
+                    
+                    <div style="margin-bottom: 25px;">
+                        <div style="color: var(--color-gold-accent); font-weight: 700; margin-bottom: 6px; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px;"><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> Official Campus Location</div>
+                        <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6; margin: 0;">Shree Balaji Convent & Junior College, Wadegaon, Taluka Balapur, District Akola, Maharashtra - 444502</p>
+                    </div>
+
+                    <a href="/admissions/portal.html" class="btn-gold" style="padding: 15px 35px; box-shadow: 0 10px 25px rgba(212,163,89,0.3);">Schedule Your Visit Now &rarr;</a>
+                </div>
+                
+                <div>
+                    <div class="map-frame-container" style="margin-top: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-border); box-shadow: 0 15px 30px rgba(0,0,0,0.08);">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d192.10976400180965!2d76.84322492501892!3d20.57999319516225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd0cab6b4b86b97%3A0x255a6ff87d25e10f!2sShree%20Balaji%20Convent%20%26%20Junior%20College!5e1!3m2!1sen!2sin!4v1785504721825!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="340" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <special-footer></special-footer>
+
+</body>
+</html>
